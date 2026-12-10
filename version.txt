@@ -1,3 +1,3 @@
-version=0.7.3
+version=0.7.5
 juego=Simulador
 url=https://gist.githubusercontent.com/e123-076/f0b799f6cfc6930039f74a250301b011/raw/juego.data
