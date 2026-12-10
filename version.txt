@@ -1,5 +1,5 @@
-version=0.8.10
+version=0.8.11
 juego=Simulador
-url=https://gist.githubusercontent.com/e123-076/f0b799f6cfc6930039f74a250301b011/raw/85c996781dbf8f5d9e6dcfca0846ab5b3c85eae0/juego.data
+url=https://gist.githubusercontent.com/e123-076/f0b799f6cfc6930039f74a250301b011/raw/469a20c1e1064717f595e2fd458701b79c6b34d5/juego.data
 sonidos=https://github.com/e123-076/simulador/releases/download/v0.8.2/sonidos.data
 sonidos_sha256=c8e1b6cbee58e19bc756f02e598b971f4d41142290be20b37e1ff47e1d3c8e48
