@@ -1,5 +1,5 @@
-version=0.9.12
+version=0.9.13
 juego=Simulador
-url=https://gist.githubusercontent.com/e123-076/f0b799f6cfc6930039f74a250301b011/raw/e98de022f35f692a489869ee1ccd27c6e09a8d52/juego.data
+url=https://gist.githubusercontent.com/e123-076/f0b799f6cfc6930039f74a250301b011/raw/76a9d6e71b6a78a9d9c87ae640797d7fc394bd92/juego.data
 sonidos=https://github.com/e123-076/simulador/releases/download/v0.9.11/sonidos.data
 sonidos_sha256=3d53e235226b50e61418b51cc45d2be3252ffe05f863afea2eba0d623b5d0749
